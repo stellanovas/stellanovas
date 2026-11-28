@@ -8,6 +8,6 @@
 
 <div align="center">
 
-  <a href="">![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fstellanovas&label=ponderers&labelColor=%23263759&countColor=%233080be&style=plastic&labelStyle=lower))</a>
+  <a href="">![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fstellanovas&label=ponderers&labelColor=%23263759&countColor=%233080be&style=plastic&labelStyle=lower)</a>
 
 </div>
